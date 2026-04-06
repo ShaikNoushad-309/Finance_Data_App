@@ -103,8 +103,8 @@ FINANCE_DATA_APP/
 
 ```bash
 # 1. Clone the repository
-git clone <your-repo-url>
-cd FINANCE_DATA_APP
+git clone <https://github.com/ShaikNoushad-309/Finance_Data_App.git>
+cd Finance_Data_App
 
 # 2. Install dependencies
 npm install
